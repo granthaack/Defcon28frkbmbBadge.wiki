@@ -11,4 +11,4 @@ Brainstorm:
   * Physical aesthetics. Adding fan grills, handles, other physical hardware for looks. 
   * Camera. Omnivision CameraCube OVM7690-R20A is $9 
   * EL Wire/Light pipes/Diffusers/Phosphors
-  * BLE, modules are as low as $3. Maybe this year the badges will talk to each other :)
+  * BLE. Seeedstudios EMB1061 BLE MODULE, $3. Maybe this year the badges will talk to each other :)
