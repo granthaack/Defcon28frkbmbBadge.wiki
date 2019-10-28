@@ -3,7 +3,7 @@
 Prototype Usage:
 * Pull SDB High
 * At address 0x74
-* Capable of Read/Write
+* Capable of Read/Write on all addresses (frame data can be read on software power off)
 * Supports auto-incrementing writes
 
 Notes:
