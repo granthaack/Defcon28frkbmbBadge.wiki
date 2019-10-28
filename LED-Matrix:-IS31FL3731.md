@@ -5,6 +5,7 @@ Prototype Usage:
 * At address 0x74
 * Capable of Read/Write
 * Supports auto-incrementing writes
+
 Notes:
 
 * When the chip starts up, it's automatically configured to be in picture mode, pointing at frame 1. 
